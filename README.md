@@ -1,4 +1,6 @@
-# Lista de Tareas (To-Do List) en React
+# Lista de Tareas
+
+Por Álvaro Ortega Hamel
 
 Aplicación web simple e interactiva para gestionar tareas, construida con **React** y **Vite**. Permite agregar nuevas tareas desde un formulario, visualizarlas en pantalla y eliminarlas de forma individual.
 
@@ -56,5 +58,5 @@ Para generar una versión optimizada de producción, se puede ejecutar `npm run 
 
 - **Separación en dos componentes (`App.jsx` y `TaskList.jsx`)**: separa la gestión del estado y las acciones (`App`) de la presentación de la lista (`TaskList`), haciendo el código más modular, legible y fácil de mantener.
 - **HTML semántico**: uso de etiquetas como `<main>`, `<header>`, `<form>`, `<label>`, `<ul>`, `<li>` y `<button>` para dar estructura clara y mejorar la accesibilidad.
-- **Estilos propios en CSS (`App.css`)**: diseño limpio y centrado con un ancho acotado para facilitar la lectura, usando Flexbox para alinear el formulario y cada fila de tarea con su botón de eliminar.
+- **Estilos propios en CSS (`App.css`)**: diseño limpio y centrado con un ancho acotado para facilitar la lectura, usando Flexbox para alinear el formulario y cada fila de tarea con su botón de eliminar. Botones con colores intuitivos: en tonos verdes para Agregar y en tonos rojos para Eliminar tareas.
 

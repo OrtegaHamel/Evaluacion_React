@@ -4,14 +4,15 @@
 
 body {
   margin: 0;
-  background-color: #0f063a;
+  background-color: #0c0c0c;
 }
 
 .app-container {
   max-width: 540px;
   margin: 3rem auto;
   padding: 1.5rem;
-  background-color: #ffffff;
+  background-color: #e0e0e6;
+  border-radius: 12px;
 }
 
 header h1 {
@@ -38,8 +39,8 @@ header h1 {
   padding: 0.65rem 1rem;
   font-size: 1rem;
   font-weight: 600;
-  color: #ffffff;
-  background-color: #2563eb;
+  color: #094d0c;
+  background-color: #7df0ad;
   border: none;
   border-radius: 8px;
   cursor: pointer;
